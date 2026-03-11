@@ -1,142 +1,162 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Smooch+Sans:wght@100..900&display=swap"
-        rel="stylesheet">
+    <title>Vanderléia Mello | Back-End Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Meu portfólio</title>
 </head>
-
 <body>
-    <header>
-        <div class="interface">
-            <div class="logo">
-                <a href="">
-                    <img src="fotos/logo.png" alt="foto da logo">
-                </a>
-            </div>
-            <nav class="menu-desktop">
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#especialidades">Especialidades</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                </ul>
-            </nav>
-            <div class="btn-contato">
-                <a href="#contato">
-                    <button>Contato</button>
-                </a>
+
+    <nav>
+        <div class="container nav-flex">
+            <div class="logo">Vanderleia<span>.py</span></div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#experiencia">Carreira</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato" class="btn-nav">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">Disponível para novos desafios</span>
+                <h1>Construindo o motor por trás de <span>grandes experiências.</span></h1>
+                <p>Especialista em Python e Engenharia de Dados. Atualmente desenvolvendo sistemas de alta performance(bolsista Bolsa Futuro Digital) no <strong>CEPEDI-IFBA</strong>.</p>
+                <div class="hero-btns">
+                    <a href="#projetos" class="btn-main">Ver Projetos <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="https://github.com/Vandamelloz" target="_blank" class="btn-sub"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <main>
-
-        <section id="inicio" class="secao">
-            <div class="intro">
-                <img src="fotos/minhafoto.jpg" alt="Foto de Vanderléia Mello" class="foto-perfil">
-                <div class="texto-intro">
-                    <h1>Olá, eu sou Vanderléia Mello 👩‍💻</h1>
-                    <p>Estudante de Engenharia Elétrica e técnico em Desenvolvimento de Sistemas; apaixonada por
-                        tecnologia e inovação</p>
-                    <a href="#sobre"><button>Saiba mais</button></a>
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Minha <span>Stack</span> Técnica</h2>
+                <p>Tecnologias que utilizo para criar soluções escaláveis.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-python"></i>
+                    <h3>Back-End</h3>
+                    <p>Python, Django, Flask, Integrações ORM e APIs RESTful.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-database"></i>
+                    <h3>Data & SQL</h3>
+                    <p>PostgreSQL, SQLite, Modelagem de dados e Otimização de queries.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-linux"></i>
+                    <h3>Infra & Tools</h3>
+                    <p>Git, Linux (Ubuntu), Docker e Metodologias Ágeis.</p>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-
-
-        <section id="especialidades" class="secao">
-            <h2>Especialidades</h2>
-            <div class="cards">
-                <div class="card">⚡ Engenharia Elétrica</div>
-                <div class="card">💻 Desenvolvimento Back-end</div>
-                <div class="card">🔌 Eletrônica e Circuitos</div>
-                <div class="card">🔧 Automação</div>
+    <section id="experiencia" class="experience">
+        <div class="container">
+            <h2 class="section-title">Trajetória <span>Profissional</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Set 2025 - Momento</span>
+                        <h3>Residente em Dev Back-End Python</h3>
+                        <h4>CEPEDI</h4>
+                        <p>Desenvolvimento de sistemas de alta performance, foco em APIs escaláveis e inovação tecnológica.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Conclusão em 2026.1</span>
+                        <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                        <h4>SENAI</h4>
+                        <p>Base sólida em lógica de programação, arquitetura de sistemas e bancos de dados.</p>
+                    </div>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
 
+    <section id="projetos" class="projects">
+    <div class="container">
+        <h2 class="section-title">Casos de <span>Sucesso</span></h2>
+        <div class="project-grid">
 
-        <section id="sobre" class="secao">
-            <h2>Sobre mim</h2>
-            <p>
-                Sou estudante de Engenharia Elétrica e Técnico em Desenvolvimento de Sistemas.
-                Tenho interesse em eletrônica, programação, automação e engenharia de dados.
-                Meu objetivo é unir teoria e prática para desenvolver soluções inteligentes
-                na área de tecnologia, embutindo nestes projetos conceitos da engenharia.
-            </p>
-        </section>
-
-
-        <section id="projetos" class="secao">
-            <h2>Projetos</h2>
-            <div class="projetos-grid">
-                <div class="projeto">
-                    <h3>Cálcula Watts</h3>
-                    <p>Ferramenta para cálculo de consumo de energia elétrica, facilitando análise e economia de energia
-                        em residências.</p>
-                        <button><a href="https://github.com/Vandamelloz/calcula">Ver projeto</a></button>
-                    
+            <div class="project-card">
+                <div class="project-img">
+                    <div class="tech-tags"><span>Node.js</span><span>PostgreSQL</span></div>
                 </div>
-
-
-                <div class="projeto">
-                    <h3>Android Studio</h3>
-                    <p>Desenvolvimento de aplicativos móveis em Java, aplicando interfaces interativas e funcionalidades
-                        completas.</p>
-                        <button> <a href="https://github.com/Vandamelloz/AndroidStudio">Ver projeto</a></button>
-                   
+                <div class="project-info">
+                    <h3>Service Order API</h3>
+                    <p>Sistema robusto para gestão de ordens de serviço. Implementação de CRUD completo com persistência em PostgreSQL, focando em integridade de dados e arquitetura escalável.</p>
+                    <a href="https://github.com/Vandamelloz/service-order-node-postgres" target="_blank" class="link-proj">Repositório <i class="fa-solid fa-code"></i></a>
                 </div>
-
-                <div class="projeto">
-                    <h3>Pokédex</h3>
-                    <p>Aplicativo mobile que simula uma Pokédex, utilizando consumo de API, exibição de dados e
-                        navegação intuitiva.</p>
-                        <button> <a href="https://github.com/Vandamelloz/pokedex">Ver projeto</a></button>
-                   <button><a href="https://vandamelloz.github.io/pokedex"> Ver site</a></button>
-                    
-                </div>
-
-                <div class="projeto">
-                    <h3>Todo List</h3>
-                    <p>Aplicativo de gerenciamento de tarefas, com funcionalidades de adicionar, editar e concluir
-                        atividades.</p>
-                        <button> <a href="https://github.com/Vandamelloz/todo-list">Ver projeto</a></button>
-                   <button> <a href="https://vandamelloz.github.io/todo-list">Ver site</a></button>
-        
-                </div>
-
-                <div class="projeto">
-                    <h3>Meu Portfólio</h3>
-                    <p>Este site pessoal demonstrando habilidades em front-end, design responsivo e apresentação profissional
-                        de projetos.</p>
-                </div>
-
             </div>
-        </section>
 
+            <div class="project-card">
+                <div class="project-img">
+                    <div class="tech-tags"><span>Python</span><span>Data Logic</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>Python Stats API</h3>
+                    <p>Desenvolvimento de uma API voltada para processamento estatístico. Aplicação de lógica matemática avançada para análise de dados de forma assíncrona e eficiente.</p>
+                    <a href="https://github.com/Vandamelloz/API-ESTAT-STICASPYTHON" target="_blank" class="link-proj">Repositório <i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
 
+            <div class="project-card">
+                <div class="project-img">
+                    <div class="tech-tags"><span>Python</span><span>CEPEDI</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>Gestão Escola de Dança</h3>
+                    <p>Sistema de gerenciamento acadêmico desenvolvido durante a residência no CEPEDI. Foco em automação de cadastros e organização de fluxos internos.</p>
+                    <a href="https://github.com/Vandamelloz/Escola_danca_cepedi" target="_blank" class="link-proj">Repositório <i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
 
-        <section id="contato" class="secao">
-            <h2>Contato</h2>
-            <p>
-                Entre em contato pelo meu
-                <a href="vandabarsa2004@gmail.com">e-mail</a>
-                ou pelo <a href="https://www.linkedin.com/in/vanderleia-mello-348711280">LinkedIn</a>.
-            </p>
-        </section>
-    </main>
+            <div class="project-card">
+                <div class="project-img">
+                    <div class="tech-tags"><span>Collaborative</span><span>Logística</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>Sistema de Logística SENAI</h3>
+                    <p>Projeto colaborativo de alta complexidade para gestão logística. Demonstra habilidade em versionamento via Git em equipe e resolução de problemas de negócio reais.</p>
+                    <a href="https://github.com/miqueiassousa/projeto-colaborativo-senai-sistema-logistica" target="_blank" class="link-proj">Repositório <i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Vamos elevar o nível do seu <span>próximo projeto?</span></h2>
+                <p>Estou aberta a oportunidades como Desenvolvedora Back-End e colaborações em Python.</p>
+                <div class="contact-links">
+                    <a href="mailto:vandabarsa2004@gmail.com" class="btn-main">Enviar E-mail</a>
+                    <a href="https://www.linkedin.com/in/vanderleia-mello-348711280/" target="_blank" class="btn-sub">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <footer>
-        <p>© 2025 Vanderléia Mello — Portfólio desenvolvido com 💙 inovação</p>
+        <p>&copy; 2026 Vanderléia Mello. Desenvolvido com foco em escalabilidade.</p>
     </footer>
-</body>
 
+</body>
 </html>
